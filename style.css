@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.content-left{
+    font-size: 30px;
+    margin-left: 70px;
+    margin-top: 110px;
+}
+
+.content-left p{
+    margin-top: 30px;
+    margin-left: 0px;
+}
+
+.content-left button{
+    background-color: #A36A4F;
+    color: aliceblue;
+    width: 150px;
+    height: 50px;
+    border-radius: 30px;
+    margin-top: 30px;
+}
+
+.rasm-1{
+    margin-left: 550px;
+    margin-top: -600px;
+}
+
+.rasm-2{
+    margin-left: 850px;
+    margin-top: -150px;
+}
+
+.bottom{
+    margin-top: 200px;
+    margin-bottom: 100px;
+    width: 1521px;
+    height: 450px;
+    background-color: #363032;
+    display: flex;
+}
+
+.cards-1{
+    margin-top: 110px;
+    margin-left: 100px;
+}
+.cards-2{
+    margin-top: 110px;
+    margin-left: 100px;
+}
+.cards-3{
+    margin-top: 110px;
+    margin-left: 100px;
+}
+.cards-4{
+    margin-top: 110px;
+    margin-left: 100px;
+}
+.cards-5{
+    margin-top: 110px;
+    margin-left: 100px;
+}
+
+.center{
+    margin-left: 350px;
+    margin-top: -680px;
+    width: 800px;
+    height: 200px;
+    background-color: #ECDAC4;
+    border-radius: 100px;
+    display: flex;
+    gap: 100px;
+}
+
+.card-1{
+    margin-left: 80px;
+    margin-top: 40px;
+}
+.card-1 img{
+    margin-left: 40px;
+}
+.card-1 h1{
+    margin-left: 30px;
+}
+
+.card-2{
+    margin-left: 0px;
+    margin-top: 40px;
+}
+.card-2 img{
+    margin-left: 35px;
+}
+.card-2 h1{
+    margin-left: 25px;
+}
+
+.card-3{
+    margin-left: 0px;
+    margin-top: 40px;
+}
+.card-3 img{
+    margin-left: 40px;
+}
+.card-3 h1{
+    margin-left: 40px;
+}
